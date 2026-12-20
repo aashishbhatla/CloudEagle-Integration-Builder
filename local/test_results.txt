@@ -1,0 +1,19 @@
+test_comment_edit_allowed (test_poc.EngineTests.test_comment_edit_allowed) ... ok
+test_edited_logic_blocked_not_executed (test_poc.EngineTests.test_edited_logic_blocked_not_executed) ... ok
+test_incomplete_documentation (test_poc.EngineTests.test_incomplete_documentation) ... ok
+test_malformed_and_oversize_rejected (test_poc.EngineTests.test_malformed_and_oversize_rejected) ... ok
+test_permission_failure_blocks (test_poc.EngineTests.test_permission_failure_blocks) ... ok
+test_two_distinct_contracts (test_poc.EngineTests.test_two_distinct_contracts) ... ok
+test_unknown_url_never_fetched (test_poc.EngineTests.test_unknown_url_never_fetched) ... ok
+test_unsupported_auth (test_poc.EngineTests.test_unsupported_auth) ... ok
+test_ai_hard_cap_without_inference (test_poc.HttpTests.test_ai_hard_cap_without_inference) ... ok
+test_approval_release_and_replay (test_poc.HttpTests.test_approval_release_and_replay) ... ok
+test_export_zip_and_executable_tests (test_poc.HttpTests.test_export_zip_and_executable_tests) ... ok
+test_failure_invalidates_old_evidence (test_poc.HttpTests.test_failure_invalidates_old_evidence) ... ok
+test_http_ui_served (test_poc.HttpTests.test_http_ui_served) ... ok
+test_reject_nonlocal_session (test_poc.HttpTests.test_reject_nonlocal_session) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 2.911s
+
+OK

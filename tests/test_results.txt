@@ -1,0 +1,20 @@
+test_config (test_hosted.HostedTests.test_config) ... ok
+test_cross_record_ticket_blocked (test_hosted.HostedTests.test_cross_record_ticket_blocked) ... ok
+test_edit_invalidates_ticket (test_hosted.HostedTests.test_edit_invalidates_ticket) ... ok
+test_executable_edit_blocked (test_hosted.HostedTests.test_executable_edit_blocked) ... ok
+test_external_url_blocked (test_hosted.HostedTests.test_external_url_blocked) ... ok
+test_missing_mappings (test_hosted.HostedTests.test_missing_mappings) ... ok
+test_no_session (test_hosted.HostedTests.test_no_session) ... ok
+test_old_ticket_should_be_revoked_after_failure (test_hosted.HostedTests.test_old_ticket_should_be_revoked_after_failure) ... expected failure
+test_paid_or_local_ai_disabled (test_hosted.HostedTests.test_paid_or_local_ai_disabled) ... ok
+test_permission_failure (test_hosted.HostedTests.test_permission_failure) ... ok
+test_release_requires_approval (test_hosted.HostedTests.test_release_requires_approval) ... ok
+test_tampered_ticket_blocked (test_hosted.HostedTests.test_tampered_ticket_blocked) ... ok
+test_two_contracts (test_hosted.HostedTests.test_two_contracts) ... ok
+test_unsupported_auth (test_hosted.HostedTests.test_unsupported_auth) ... ok
+test_zip_export (test_hosted.HostedTests.test_zip_export) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.203s
+
+OK (expected failures=1)

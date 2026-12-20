@@ -1,0 +1,81 @@
+{
+  "openapi": "3.0.3",
+  "info": {
+    "title": "Calendly (curated contract excerpt)",
+    "version": "1"
+  },
+  "servers": [
+    {
+      "url": "https://api.calendly.com"
+    }
+  ],
+  "components": {
+    "securitySchemes": {
+      "token": {
+        "type": "http",
+        "scheme": "bearer"
+      }
+    }
+  },
+  "security": [
+    {
+      "token": []
+    }
+  ],
+  "paths": {
+    "/users/me": {
+      "get": {
+        "summary": "Get current authenticated user and organization"
+      }
+    },
+    "/organization_memberships": {
+      "get": {
+        "summary": "List organization user memberships",
+        "parameters": [
+          {
+            "name": "organization",
+            "in": "query",
+            "required": true
+          },
+          {
+            "name": "page_token",
+            "in": "query"
+          }
+        ],
+        "x-items": "collection",
+        "x-next": "pagination.next_page_token",
+        "x-page-param": "page_token",
+        "x-user-id": "user.uri",
+        "x-email": "user.email"
+      }
+    },
+    "/scheduled_events": {
+      "get": {
+        "summary": "List scheduled events by host, usage proxy",
+        "parameters": [
+          {
+            "name": "organization",
+            "in": "query",
+            "required": true
+          },
+          {
+            "name": "min_start_time",
+            "in": "query"
+          },
+          {
+            "name": "max_start_time",
+            "in": "query"
+          },
+          {
+            "name": "page_token",
+            "in": "query"
+          }
+        ],
+        "x-items": "collection",
+        "x-next": "pagination.next_page_token",
+        "x-page-param": "page_token",
+        "x-usage-user": "event_memberships[].user"
+      }
+    }
+  }
+}

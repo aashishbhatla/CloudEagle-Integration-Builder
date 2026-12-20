@@ -1,0 +1,52 @@
+{
+  "openapi": "3.0.3",
+  "info": {
+    "title": "Test Workspaces API (fictional)",
+    "version": "1"
+  },
+  "servers": [
+    {
+      "url": "https://test-workspaces.invalid/v1"
+    }
+  ],
+  "components": {
+    "securitySchemes": {
+      "apiKey": {
+        "type": "apiKey",
+        "in": "header",
+        "name": "X-API-Key"
+      }
+    }
+  },
+  "security": [
+    {
+      "apiKey": []
+    }
+  ],
+  "paths": {
+    "/directory/people": {
+      "get": {
+        "summary": "List employee directory users",
+        "x-items": "items",
+        "x-next": "next_cursor",
+        "x-page-param": "cursor",
+        "x-user-id": "employee_id",
+        "x-email": "email"
+      }
+    },
+    "/audit/activity": {
+      "get": {
+        "summary": "List user activity events for usage reporting",
+        "x-items": "items",
+        "x-next": "next_cursor",
+        "x-page-param": "cursor",
+        "x-usage-user": "actor_id"
+      }
+    },
+    "/admin/delete": {
+      "delete": {
+        "summary": "Delete users"
+      }
+    }
+  }
+}
